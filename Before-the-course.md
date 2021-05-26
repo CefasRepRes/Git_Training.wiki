@@ -11,7 +11,16 @@ If you don't yet have one, create a [free account](https://github.com/pricing) o
 
 You shouldn't need administrator rights.
 
-### IMPORTANT: 
+#### Token Authentication
+
+To use git from the command line, you will need to use token authentication. This essentially works as a password that is unique to your GitHub account. 
+
+If installing for the first time, you should be prompted to create a token. 
+
+To create a token for an existing account, follow the instructions [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
+
+
+#### Windows Installations 
 In the Windows installation wizard accept all the default settings **except for the default text editor**. 
 
 If you are not familiar with any of the editors, **choose notepad**. 
@@ -46,7 +55,7 @@ You can replace notepad with whatever editor you prefer, as suggested [here](htt
 
 NB. The editor chosen here is only for simple/short "commit" messages, so you do not need anything fancy - simpler the better! *Your choice will not determine the editor you use for regular day-to-day coding work.*  
 
-### Aside: Default editor
+#### Aside: Default editor
 
 If you do not set an editor, the default will be [**vi**](https://www.thegeekdiary.com/basic-vi-commands-cheat-sheet/). This is a great editor to work with, _*if you are familiar with it*_! If you are not familiar with this editor, it is not intuitive to work with. 
 
