@@ -13,7 +13,7 @@ You shouldn't need administrator rights.
 
 #### Token Authentication
 
-To use git from the command line, you will need to use token authentication. This essentially works as a password that is unique to your GitHub account. 
+To manage your GitHub repositories from the command line, you will need to use token authentication. This essentially works as a password that is unique to your GitHub account. 
 
 If installing for the first time, you should be prompted to create a token. 
 
