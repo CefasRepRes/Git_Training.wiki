@@ -1,7 +1,7 @@
-# Course on Introduction to Git & GitHub: How to manage and share your code
+# Introduction to Git & GitHub: How to manage and share your code
 
 ## What
-Training course between Cefas and the [Centre for Environment Fisheries and Aquaculture Science (Cefas)](https://www.cefas.co.uk) and the [University of East Anglia (UEA)](www.uea.ac.uk).
+Training course between Cefas and the [Centre for Environment Fisheries and Aquaculture Science (Cefas)](https://www.cefas.co.uk) and the [University of East Anglia (UEA)](https://www.uea.ac.uk).
 
 
 Instructors:
