@@ -15,7 +15,7 @@ You shouldn't need administrator rights.
 
 To manage your GitHub repositories from the command line, you will need to use token authentication. This essentially works as a password, but one which has more limited access to your account and which is unique to each device you use to access GitHub. For more details see [here](https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/).
 
-If installing git on windows for the first time you should be prompted to create a token (requires v2.29.0 or greater). 
+If installing git on windows for the first time you should be automatically prompted to create a token when you access a private repository (requires v2.29.0 or greater). 
 
 Older versions of git, and most of the options available for Linux and OS X will require manually creating a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
 
