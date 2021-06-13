@@ -22,7 +22,7 @@ After the course you will understand the git paradigm and how to do the most imp
 
 * [Review of most popular git clients.](https://www.hostinger.co.uk/tutorials/best-git-gui-clients/)
 
-A basic demonstration of workflow in either RStudio or GitHub Desktop can be found [here](https://www.dropbox.com/s/nb9jwmjehlgjoo8/Desktop_RStudio_Tips.pdf?dl=0).
+A basic demonstration of workflow in either RStudio or GitHub Desktop can be found [here](https://www.dropbox.com/s/ft2g0ofa5e2kbi5/Desktop_RStudio_Tips.pdf?dl=0).
 
 ## Cefas Help
 
