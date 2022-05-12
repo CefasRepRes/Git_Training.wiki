@@ -14,15 +14,17 @@ Additional support:
 
 * _David Ryder, Cefas_
 
+* _Robert Blackwell, Cefas_
+
 ## When
 
-* Monday 14th June, 10:00-12:00
-* Monday 14th June, 13:30-15:30
-* Tuesday 15th June, 13:30-15:30
+* Friday 27th May, 9:30-16:00
 
 ## Where
 
-From the comfort of your own home! 
+The course will be available for either in-person or online attendance. 
+
+The in-person event will be held in the Julian Study Centre (JSC 2.02), University of East Anglia, Norwich, NR47TJ.
 
 ## Before the Course
 
@@ -31,9 +33,9 @@ Please see instructions [here](https://github.com/CefasRepRes/Git_Training/wiki/
 
 ## On the Day
 
-The course will run over three sessions. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training/wiki/Schedule).
+The course will include three sessions. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training/wiki/Schedule).
 
-The online event will be hosted through UEA Blackboard. Links to the event will be shared with those registered. *You will not need a UEA account to access the event.* 
+The online event will be hosted through UEA Blackboard. Links to the event will be shared with those registered for online attendance. *You will not need a UEA account to access the event.* 
 
 It is _strongly_ recommended that you use the [Chrome](https://www.google.com/chrome/) internet browser to access the Blackboard event link.
 

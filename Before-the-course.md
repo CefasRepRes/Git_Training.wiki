@@ -3,7 +3,7 @@ To ensure that all runs smoothly on the day, please read and follow this advice 
 
 ## I - Create a GitHub Account
 
-If you don't yet have one, create a [free account](https://github.com/pricing) on GitHub. This will allow you to create private or public repositories of your own code.
+If you don't yet have one, create a free personal account on [GitHub](https://github.com/). This will allow you to create private or public repositories of your own code.
 
 ## II - Install git software
 
@@ -28,7 +28,7 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 ## III - Test the installation
 
-1. Start the command line. In Windows this is done by starting "git Bash" from the start menu. In macOS or linux just start your terminal.
+1. Start the command line. In Windows this is done by starting "git Bash" from the start menu. In macOS or linux, just start your terminal.
 
 2. Issue the command 
 ```
@@ -53,7 +53,7 @@ git config --global core.editor "notepad"
 ```
 You can replace notepad with whatever editor you prefer, as suggested [here](https://help.github.com/en/articles/associating-text-editors-with-git).
 
-NB. The editor chosen here is only for simple/short "commit" messages, so you do not need anything fancy - simpler the better! *Your choice will not determine the editor you use for regular day-to-day coding work.*  
+NB. The editor chosen here is only for simple/short "commit" messages, so you do not need anything fancy - the simpler the better! *Your choice will not determine the editor you use for regular day-to-day coding work.*  
 
 #### Aside: Default editor
 
@@ -68,10 +68,12 @@ In the final session, you will have the chance to organise some of your existing
 
 ## Optional: GitHub Desktop or RStudio
 
-This course will focus on using git commands from the command line. 
+This course will focus on using git from the command line. 
 
 After the course, if you'd prefer to use a graphical interface, there are a number of options you could consider. More information is available in the links provided [here](https://github.com/CefasRepRes/Git_Training/wiki/Help#git-clients-with-graphical-user-interface-gui).
 
 [GitHub Desktop](https://desktop.github.com/) provides a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). 
 
-If you are an RStudio user it is possible to do many basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
+If you are an RStudio user it is possible to use many basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
+
+If you are a python user, it is possible to use many basic git operations from the [pycharm IDE](https://www.jetbrains.com/help/pycharm/version-control-integration.html). 

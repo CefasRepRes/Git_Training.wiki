@@ -1,42 +1,43 @@
-The course will run over three days: 
+The course will run from 9:30-16:00, however the room and online event will be available from 9:00 on the day.
 
-* Session 1: Monday 14th June, 10:00-12:00
-* Session 2: Monday 14th June, 13:30-15:30
-* Session 3: Tuesday 15th June, 13:30-15:30
+_For online attendees, lunch will not be provided, so please plan to bring or buy your own on the day._ 
 
 ## Outline of the course
 
-Each session will have a combination of presentations and practical exercises. 
+Each session will have a combination of presentations and practical exercises. Please note that exact timings may vary on the day.
 
-### [Session 1](https://www.dropbox.com/s/zpf08xqjn6vfex2/Introduction_GitHub_1.pdf?dl=0)
-
-* **10:00-10:45 – Installation and Introduction to Command Line** 
+* 9:00-9:30 - Room and online event open for set-up. 
+  * For in-person attendees, please ensure you have access to eduroam or the Cloud. 
+  
+* **9:30-10:00 – [Installation and Introduction to Command Line](https://www.dropbox.com/s/zpf08xqjn6vfex2/Introduction_GitHub_1.pdf?dl=0)** 
   * [Testing installation](Before-the-Course)
   * Introduction to [command line basics](https://www.dropbox.com/s/77d9xu3qciwssum/Command%20Line%20Cheat%20Sheet.pdf?dl=0)
 
-* **10:45-12:00 - Introduction to Git & GitHub**
+* **10:00-12:00 - [Introduction to Git & GitHub](https://www.dropbox.com/s/zpf08xqjn6vfex2/Introduction_GitHub_1.pdf?dl=0)**
   * Why use version control, what is Git/GitHub? 
   * Basic Git workflow
-  * Use of GitHub 
-
-### [Session 2](https://www.dropbox.com/s/4tt8g3fdbzfk3bl/Introduction_GitHub_2.pdf?dl=0)
-* **13:30-15:30: Further ways to manage your own projects**  
+  * **11:00-11:15 - Break**
+  * Use of GitHub   
+  
+* **12:00-13:00 - Lunch**  
+  
+* **13:00-14:45 - [Further ways to manage your own projects](https://www.dropbox.com/s/4tt8g3fdbzfk3bl/Introduction_GitHub_2.pdf?dl=0)**  
   * When mistakes happen. 
   * Creating branches 
 
-### [Session 3](https://www.dropbox.com/s/3lwu1x5r5kh28wz/Introduction_GitHub_3.pdf?dl=0)
-* **13:30-14:30: How to collaborate?** 
+* **14:45-15:00 - Break**
+  
+* **15:00-16:00 - [How to collaborate?](https://www.dropbox.com/s/3lwu1x5r5kh28wz/Introduction_GitHub_3.pdf?dl=0)** 
   * Access permissions  
   * Benefits of Organisations
   * How to clone or fork repositories?
   * Sharing in practice.
 
-* **14:30-15:30: Personal practice/ Q&A** 
-  * Test all the above with your own projects.
-  * Summary of some FAQs
+* **16:00-16:30 - Personal practice/ Q&A** 
+  * Instructors will be available after the course to answer any questions.
 
 ## Feedback
 
-At the end of the course, we would really appreciate your feedback [here](https://forms.gle/B4RpEzYvmUHDkpH66).
+At the end of the course, we would really appreciate your feedback [here](??).
 
 All responses will be anonymous. 
