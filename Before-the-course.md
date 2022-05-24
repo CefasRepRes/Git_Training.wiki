@@ -63,7 +63,7 @@ Make sure you choose an editor that is quick, simple and easy for you to work wi
 
 ## VI - Bring code/projects you want to track
 
-In the final session, you will have the chance to organise some of your existing code into a repository and to put it online into a GitHub repository. So, think ahead about what might be your first repository ...
+At the end of the day, you will have the chance to organise some of your existing code into a repository and to put it online into a GitHub repository. So, think ahead about what might be your first repository, or if you would like any advice on how to manage a particular project ...
 
 
 ## Optional: GitHub Desktop or RStudio
