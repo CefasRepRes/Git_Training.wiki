@@ -1,8 +1,8 @@
 If you get stuck using git either during or after the course, there are lots of useful references out there. 
 
 Here are a couple of "cheat sheets" you might find useful to refer to: 
-* For [git commands](https://www.dropbox.com/s/svkgk44v7nykw67/github-git-cheat-sheet.pdf?dl=0) 
-* For [unix commands](https://www.dropbox.com/s/qgrxqly994rt4a1/Command%20Line%20Cheat%20Sheet.pdf?dl=0)
+* For [git commands](https://www.dropbox.com/s/w3v90w514z0c6gu/git-cheat-sheet-education.pdf?dl=0) 
+* For [unix commands](https://www.dropbox.com/s/vwskd5u6bxlvo7y/Command%20Line%20Cheat%20Sheet.pdf?dl=0)
 
 To open documentation on any git command, from the command line use: 
 ```
@@ -24,7 +24,11 @@ After the course you will understand the git paradigm and how to do the most imp
 
 A basic demonstration of workflow in either RStudio or GitHub Desktop can be found [here](https://www.dropbox.com/s/ft2g0ofa5e2kbi5/Desktop_RStudio_Tips.pdf?dl=0).
 
+For python users, many git commands can also be used within [PyCharm](https://www.jetbrains.com/help/pycharm/set-up-a-git-repository.html).
+
 ## Cefas Help
 
-For members of [CefasRepRes](https://www.github.com/CefasRepRes), further help relating to use of GitHub wihtin the organisation can be found in the [Cefas Guides](https://www.github.com/CefasRepRes/cefas-guides/).
+For members of [CefasRepRes](https://www.github.com/CefasRepRes), further help relating to use of GitHub within the organisation can be found in the [Cefas Guides](https://www.github.com/CefasRepRes/cefas-guides/). 
+
+If you are not yet a member of CefasRepRes, please contact [github@cefas.co.uk](mailto:github@cefas.co.uk).
 
