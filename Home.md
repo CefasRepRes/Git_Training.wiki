@@ -10,9 +10,9 @@ Instructors:
 
 * _Tiago Silva, Cefas_
 
-Additional support: 
-
 * _David Ryder, Cefas_
+
+Additional support: 
 
 * _Robert Blackwell, Cefas_
 
