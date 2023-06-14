@@ -9,7 +9,7 @@ If you don't yet have one, create a free personal account on [GitHub](https://gi
 
 **Please make sure you install the [git software](https://git-scm.com/download/) before the course.** 
 
-You shouldn't need administrator rights.
+You shouldn't need administrator rights for Windows.
 
 #### Token Authentication
 
