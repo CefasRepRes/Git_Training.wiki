@@ -15,18 +15,68 @@ You shouldn't need administrator rights on Windows.
 
 To manage your GitHub repositories from the command line, you will need to use token authentication. This essentially works as a password, but one which has more limited access to your account and which is unique to each device you use to access GitHub. For more details see [here](https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/).
 
-If you have installed git on windows you should be automatically prompted to create a token when you access a private repository for the first time (requires v2.29.0 or greater). 
+If you have installed ['git for windows'](https://gitforwindows.org/) you should be automatically prompted to create a token when you access a private repository for the first time (requires v2.29.0 or greater). 
 
-If you are using a recent Linux distro, or have [Homebrew](https://docs.brew.sh/Installation)installed on OS X, you should be able to install [gh](https://cli.github.com/manual/gh_auth_login), and use it to for authentication
+If you are using OS X or Linux you can use the [gh](https://cli.github.com/manual/gh_auth_login) package to authenticate Git using your GitHub credentials.
 
 Older versions of git installed on Windows, Linux and OS X will require manually creating a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
-
 
 #### Windows Installations 
 In the Windows installation wizard accept all the default settings **except for the default text editor**. 
 
 If you are not familiar with any of the editors, **choose notepad**. 
 
+#### Linux Installation (using mambaforge)
+
+1. Open a terminal.
+
+2. Download mambaforge:
+
+`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh`
+
+2. Install mambaforge:
+
+`sh Mambaforge-Linux-x86_64.sh`
+
+3. Agree to the license, agree to the default location for installing mamba, and when the installer offers to intialize Mambaforge type 'yes'.
+
+4. Create an environment with the latest version of git and gh installed:
+
+`mamba create --name=git git gh`
+
+5. Activate the environment.
+
+`mamba activate git`
+
+6. Authenticate git using your GitHub credentials (if you accept the default options it requires an internet browser):
+
+`gh auth login`
+
+#### MacOS Installation (using mambaforge)
+
+1. Open 'Terminal' (which is an app included with every copy of OS X).
+
+3. Download mambaforge:
+
+`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-MacOSX-x86_64.sh`
+
+2. Install mambaforge:
+
+`sh Mambaforge-MacOSX-x86_64.sh`
+
+3. Agree to the license, agree to the default location for installing mamba, and when the installer offers to intialize Mambaforge type 'yes'.
+
+4. Create an environment with the latest version of git and gh installed:
+
+`mamba create --name=git git gh`
+
+5. Activate the environment.
+
+`mamba activate git`
+
+6. Authenticate git using your GitHub credentials (if you accept the default options it requires an internet browser):
+
+`gh auth login`
 
 ## III - Test the installation
 
