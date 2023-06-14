@@ -48,9 +48,21 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 `mamba activate git`
 
-6. Authenticate git using your GitHub credentials (if you accept the default options it requires an internet browser):
+6. Authenticate git using your GitHub credentials:
 
-`gh auth login`
+`BROWSER=FALSE gh auth login`
+
+7. Keep pressing the return key.
+
+8. Eventually you will see the following message:
+
+`Please try entering the URL in your browser manually`
+
+8. Go to the following URL:
+
+https://github.com/login/device
+
+9. Login, enter the one-time code output by gh, and then click okay to authenticate git.
 
 #### MacOS Installation (using mambaforge)
 
@@ -74,9 +86,21 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 `mamba activate git`
 
-6. Authenticate git using your GitHub credentials (if you accept the default options it requires an internet browser):
+6. Authenticate git using your GitHub credentials:
 
-`gh auth login`
+`BROWSER=FALSE gh auth login`
+
+7. Keep pressing the return key.
+
+8. Eventually you will see the following message:
+
+`Please try entering the URL in your browser manually`
+
+8. Go to the following URL:
+
+https://github.com/login/device
+
+9. Login, enter the one-time code output by gh, and then click okay to authenticate git.
 
 ## III - Test the installation
 
