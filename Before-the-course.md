@@ -17,7 +17,9 @@ To manage your GitHub repositories from the command line, you will need to use t
 
 If you have installed git on windows you should be automatically prompted to create a token when you access a private repository for the first time (requires v2.29.0 or greater). 
 
-Older versions of git, and most of the options available for Linux and OS X will require manually creating a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
+If you are using a recent Linux distro, or have [Homebrew](https://docs.brew.sh/Installation)installed on OS X, you should be able to install [gh](https://cli.github.com/manual/gh_auth_login), and use it to for authentication
+
+Older versions of git installed on Windows, Linux and OS X will require manually creating a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
 
 
 #### Windows Installations 
