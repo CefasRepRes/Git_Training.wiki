@@ -68,39 +68,35 @@ https://github.com/login/device
 
 1. Open 'Terminal' (which is an app included with every copy of OS X).
 
-3. Download mambaforge:
+2. Download mambaforge:
 
 `curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-MacOSX-x86_64.sh`
 
-2. Install mambaforge:
+3. Install mambaforge:
 
 `sh Mambaforge-MacOSX-x86_64.sh`
 
-3. Agree to the license, agree to the default location for installing mamba, and when the installer offers to intialize Mambaforge type 'yes'.
+4. Following the on screen instructions, type yes, when appropriate, to continue with the installation, after being warned the computer is not 64-bit, to agree to the license and to initialise Mambaforge.
 
-4. Create an environment with the latest version of git and gh installed:
+5. Close the terminal and then open it (using the menu or '⌘' + 'N' shortcut).
+
+6. Create an environment with the latest version of git and gh installed:
 
 `mamba create --name=git git gh`
 
-5. Activate the environment.
+7. Activate the environment.
 
 `mamba activate git`
 
-6. Authenticate git using your GitHub credentials:
+8. Authenticate git using your GitHub credentials:
 
-`BROWSER=FALSE gh auth login`
+`gh auth login`
 
-7. Keep pressing the return key.
+9. Keep pressing the return key.
 
-8. Eventually you will see the following message:
+10. Eventually a tab on your internet browser should open a page from GitHub's website.
 
-`Please try entering the URL in your browser manually`
-
-8. Go to the following URL:
-
-https://github.com/login/device
-
-9. Login, enter the one-time code output by gh, and then click okay to authenticate git.
+11. Login, enter the one-time code output by gh, and then click the 'Authorize github' button to grant git access to your GitHub credentials.
 
 ## III - Test the installation
 
