@@ -78,7 +78,7 @@ https://github.com/login/device
 
 4. Following the on screen instructions, type yes, when necesssary, to continue with the installation, after being warned the computer is not 64-bit, to agree to the license and to initialise Mambaforge.
 
-5. Close the terminal and then open it (using the menu or '⌘' + 'N' shortcut).
+5. Close the terminal and then open it again (using the menu or '⌘' + 'N' shortcut).
 
 6. Create an environment with the latest version of git and gh installed:
 
