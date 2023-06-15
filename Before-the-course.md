@@ -76,7 +76,7 @@ https://github.com/login/device
 
 `sh Mambaforge-MacOSX-x86_64.sh`
 
-4. Following the on screen instructions, type yes, when appropriate, to continue with the installation, after being warned the computer is not 64-bit, to agree to the license and to initialise Mambaforge.
+4. Following the on screen instructions, type yes, when necesssary, to continue with the installation, after being warned the computer is not 64-bit, to agree to the license and to initialise Mambaforge.
 
 5. Close the terminal and then open it (using the menu or '⌘' + 'N' shortcut).
 
