@@ -1,7 +1,7 @@
 # Introduction to Git & GitHub: How to manage and share your code
 
 ## What
-Training course between Cefas and the [Centre for Environment Fisheries and Aquaculture Science (Cefas)](https://www.cefas.co.uk) and the [University of East Anglia (UEA)](https://www.uea.ac.uk).
+Training course between Cefas and the [Centre for Environment Fisheries and Aquaculture Science (Cefas)](https://www.cefas.co.uk), [ARIES DTP](https://www.aries-dtp.ac.uk/), and the [University of East Anglia (UEA)](https://www.uea.ac.uk).
 
 
 Instructors:
@@ -18,13 +18,14 @@ Additional support:
 
 ## When
 
-* Friday 27th May, 9:30-16:00
+* Friday 23rd June, 9:30-16:00
 
 ## Where
 
-The course will be available for either in-person or online attendance. 
+The course will be hosted as an in-person event, held in the *Julian Study Centre (JSC 1.02), University of East Anglia, Norwich, NR47TJ*.
 
-The in-person event will be held in the Julian Study Centre (JSC 2.02), University of East Anglia, Norwich, NR47TJ.
+Directions to the building can be found here: [///stop.homes.lobby](http://what3words.com/stop.homes.lobby)
+
 
 ## Before the Course
 
@@ -35,14 +36,15 @@ Please see instructions [here](https://github.com/CefasRepRes/Git_Training/wiki/
 
 The course will include three sessions. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training/wiki/Schedule).
 
-The online event will be hosted through UEA Blackboard. Links to the event will be shared with those registered for online attendance. *You will not need a UEA account to access the event.* 
+### Wifi access
+...
 
-It is _strongly_ recommended that you use the [Chrome](https://www.google.com/chrome/) internet browser to access the Blackboard event link.
-
+### Travel to UEA
+...
 
 ## After the Course
 
 It would be really useful for you to provide feedback on the course. Did you find it useful? What could be improved next time?  
 
-Please provide your anonymous feedback [here](https://forms.gle/zQ2NG2GAQkftz3ts7).
+Please provide your anonymous feedback [here](...).
 
