@@ -5,6 +5,11 @@ To ensure that all runs smoothly on the day, please read and follow this advice 
 
 If you don't yet have one, create a free personal account on [GitHub](https://github.com/). This will allow you to create private or public repositories of your own code.
 
+#### Account settings
+For Cefas users, please choose two-factor authentication (2FA) for your GitHub account. For UEA attendees, we *strongly* recommend choosing this option as well, to improve security on your account. 
+
+The easiest way to configure 2FA with GitHub is to use an authenticator app, as described [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication#configuring-two-factor-authentication-using-a-totp-mobile-app). 
+
 ## II - Install git software
 
 **Please make sure you install the [git software](https://git-scm.com/download/) before the course.** 
