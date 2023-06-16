@@ -17,9 +17,9 @@ To manage your GitHub repositories from the command line, you will need to use t
 
 If you have installed ['git for windows'](https://gitforwindows.org/) you should be automatically prompted to create a token when you access a private repository for the first time (requires v2.29.0 or greater). 
 
-If you are using OS X or Linux you can use the [gh](https://cli.github.com/manual/gh_auth_login) package to authenticate Git using your GitHub credentials.
+We have written some instructions for installing git on OS X and Linux devices, which includes setting up git with access to your GitHub account. 
 
-Older versions of git installed on Windows, Linux and OS X will require manually creating a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
+If you decide to install git using a different method, or you already have an older version of git installed on your Windows, Linux or OS X device, you may have to manually create a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
 
 #### Windows Installations 
 In the Windows installation wizard accept all the default settings **except for the default text editor**. 
@@ -30,7 +30,7 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 There are many, many ways of installing git on Linux and Mac devices. If you are already familiar with a given package manager, try installing the git and gh packages before the workshop. Otherwise, instructions are provided for installing git using mamba, a cross platform package manager which supports installing a large number of up to date, open source packages for scientific programming and analysis across a wide range of different software environments. 
 
-Click here for installing git on Linux or Mac devices.
+Click here for instructions on how to install git on Linux or Mac devices.
 
 ## III - Test the installation
 
