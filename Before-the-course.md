@@ -17,7 +17,7 @@ To manage your GitHub repositories from the command line, you will need to use t
 
 If you have installed ['git for windows'](https://gitforwindows.org/) you should be automatically prompted to create a token when you access a private repository for the first time (requires v2.29.0 or greater). 
 
-We have written some instructions for installing the latest version of git on OS X and Linux devices, which includes setting up git with access to your GitHub account. 
+We have written some instructions for installing the latest version of git on [Mac](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Macs) and [Linux](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Linux) devices, which includes setting up git with access to your GitHub account. 
 
 If you decide to install git using a different method, or you already have an older version of git installed on your Windows, Linux or OS X device, you may have to manually create a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
 
@@ -30,7 +30,7 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 There are many, many ways of installing git on Linux and Mac devices. If you are already familiar with a given package manager, try installing the git and gh packages before the workshop. Otherwise, instructions are provided for installing git using mamba, a cross platform package manager which supports installing a large number of up to date, open source packages for scientific programming and analysis across a wide range of different software environments. 
 
-Click here for instructions on how to install git on Linux or Mac devices.
+Click here for instructions on how to install git on [Linux](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Linux) or [Macs](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Macs) devices.
 
 ## III - Test the installation
 
