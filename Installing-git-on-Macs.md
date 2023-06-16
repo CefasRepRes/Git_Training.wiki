@@ -1,6 +1,6 @@
 #### OS X Installation using mambaforge 
 
-Please note, this should work on any Mac running OS 10.9 or later, with an intel or silicon processor. 
+This should work on any Mac running OS 10.9 or later, with an intel or silicon processor. 
 
 1. Open 'Terminal' (which is an app included with every copy of OS X).
 
