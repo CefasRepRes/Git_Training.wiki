@@ -30,7 +30,7 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 There are many, many ways of installing git on Linux and Mac devices. If you are already familiar with a given package manager, try installing the git and gh packages before the workshop. Otherwise, instructions are provided for installing git using mamba, a cross platform package manager which supports installing a large number of up to date, open source packages for scientific programming and analysis across a wide range of different software environments. 
 
-Click here for instructions on how to install git on [Linux](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Linux) or [Macs](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Macs) devices.
+Click here for instructions on how to install git on [Linux](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Linux) or [Mac](https://github.com/CefasRepRes/Git_Training/wiki/Installing-git-on-Macs) devices.
 
 ## III - Test the installation
 
