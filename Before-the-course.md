@@ -26,71 +26,11 @@ In the Windows installation wizard accept all the default settings **except for 
 
 If you are not familiar with any of the editors, **choose notepad**. 
 
-#### Linux Installation (using mambaforge)
+#### Installing on Linux or Mac devices
 
-1. Open a terminal.
+There are many, many ways of installing git on Linux and Mac devices. If you are already familiar with a given package manager, try installing the git and gh packages before the workshop. Otherwise, instructions are provided for installing git using mamba, a cross platform package manager which supports installing a large number of up to date, open source packages for scientific programming and analysis across a wide range of different software environments. 
 
-2. Download mambaforge:
-
-`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh`
-
-2. Install mambaforge:
-
-`sh Mambaforge-Linux-x86_64.sh`
-
-3. Agree to the license, agree to the default location for installing mamba, and when the installer offers to intialize Mambaforge type 'yes'.
-
-4. Create an environment with git and gh installed:
-
-`mamba create --name=git git gh=2.24.1`
-
-5. Activate the environment.
-
-`mamba activate git`
-
-6. Authenticate git using your GitHub credentials:
-
-`gh auth login`
-
-7. Keep pressing the return key.
-
-8. Eventually a tab on your internet browser should open a page from GitHub's website.
-
-9. Login, enter the one-time code output by gh, and then click the 'Authorize github' button to grant git access to your GitHub credentials.
-
-#### MacOS Installation (using mambaforge)
-
-1. Open 'Terminal' (which is an app included with every copy of OS X).
-
-2. Download mambaforge:
-
-`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-MacOSX-x86_64.sh`
-
-3. Install mambaforge:
-
-`sh Mambaforge-MacOSX-x86_64.sh`
-
-4. Agree to continue with the installation, if you are warned about the computer not being 64-bit, agree to the license, and when the installer offers to intialize Mambaforge type 'yes'.
-
-5. Close the terminal and then open it again (using the menu or '⌘' + 'N' shortcut).
-
-6. Create an environment with the latest version of git and gh installed:
-
-`mamba create --name=git git gh`
-
-7. Activate the environment.
-
-`mamba activate git`
-
-8. Authenticate git using your GitHub credentials:
-
-`gh auth login`
-
-9. Keep pressing the return key.
-
-10. Eventually a tab on your internet browser should open a page from GitHub's website.
-
-11. Login, enter the one-time code output by gh, and then click the 'Authorize github' button to grant git access to your GitHub credentials.
+Click here for installing git on Linux or Mac devices.
 
 ## III - Test the installation
 
