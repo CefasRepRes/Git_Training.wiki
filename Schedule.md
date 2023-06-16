@@ -6,7 +6,7 @@ _Lunch will not be provided. Please plan to bring or buy your own on the day (th
 
 Each session will have a combination of presentations and practical exercises. Please note that exact timings may vary on the day.
 
-* 9:00-9:30 - Room open for set-up and troubleshooting installations. 
+* 9:00-9:30 - Room open for set-up and troubleshooting installations.
   * Please ensure you have internet access through eduroam or the Cloud. 
   
 * **9:30-12:00 – [Introduction to Git & GitHub](https://www.dropbox.com/s/cxj54ivuj665vwf/Introduction_GitHub_1%20-%202022.pdf?dl=0)**
@@ -30,7 +30,7 @@ Each session will have a combination of presentations and practical exercises. P
   * How to clone or fork repositories?
   * Sharing in practice.
 
-* **16:00-16:30 - Personal practice/ Q&A** 
+* 16:00-16:30 - Personal practice/ Q&A
   * Instructors will be available after the course to answer any questions.
 
 ## Feedback
