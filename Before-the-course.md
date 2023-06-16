@@ -22,7 +22,7 @@ If you installed git a while back, please check the version of your installation
 
 ```git --version```
 
-If your version is earlier than 2.39.1, please update it before the course (or install the latest version using the links above).
+If your version is earlier than 2.39.1, please update it before the course (or install the latest version).
 
 ### Token Authentication
 
