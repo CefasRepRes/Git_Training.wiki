@@ -12,7 +12,7 @@ Each session will have a combination of presentations and practical exercises. P
 * **9:30-12:00 – [Introduction to Git & GitHub](https://www.dropbox.com/s/cxj54ivuj665vwf/Introduction_GitHub_1%20-%202022.pdf?dl=0)**
   * Why use version control, what is Git/GitHub? 
   * Introduction to [command line basics](https://www.dropbox.com/s/vwskd5u6bxlvo7y/Command%20Line%20Cheat%20Sheet.pdf?dl=0) 
-  * **10:45-11:00 - Break**
+* **10:45-11:00 - Break**
   * Basic Git workflow
   * Use of GitHub   
   
