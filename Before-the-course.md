@@ -55,7 +55,8 @@ Instructions for installing git, and accessing to your GitHub account, on your r
 
 ### Using git on UEA HPC
 
-If you plan to use git on Ada, you should access their most recent installation using: ```module add git``
+If you plan to use git on Ada, you should access their most recent installation using: 
+```module add git```
 
 
 ## III - Test the installation
