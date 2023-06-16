@@ -1,6 +1,6 @@
 #### Linux Installation using mambaforge
 
-This should work on any 64-bit Intel or AMD computer running any Linux distribution which includes glibc 2.12 or higher (around 2010)
+This should work on any 64-bit Intel or AMD computer running any Linux distribution released after 2011
 
 1. Open a terminal.
 
