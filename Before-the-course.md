@@ -40,9 +40,9 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 3. Agree to the license, agree to the default location for installing mamba, and when the installer offers to intialize Mambaforge type 'yes'.
 
-4. Create an environment with the latest version of git and gh installed:
+4. Create an environment with git and gh installed:
 
-`mamba create --name=git git gh`
+`mamba create --name=git git gh=2.24.1`
 
 5. Activate the environment.
 
@@ -50,19 +50,13 @@ If you are not familiar with any of the editors, **choose notepad**.
 
 6. Authenticate git using your GitHub credentials:
 
-`BROWSER=FALSE gh auth login`
+`gh auth login`
 
 7. Keep pressing the return key.
 
-8. Eventually you will see the following message:
+8. Eventually a tab on your internet browser should open a page from GitHub's website.
 
-`Please try entering the URL in your browser manually`
-
-8. Go to the following URL:
-
-https://github.com/login/device
-
-9. Login, enter the one-time code output by gh, and then click okay to authenticate git.
+9. Login, enter the one-time code output by gh, and then click the 'Authorize github' button to grant git access to your GitHub credentials.
 
 #### MacOS Installation (using mambaforge)
 
