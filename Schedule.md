@@ -7,7 +7,7 @@ _Lunch will not be provided. Please plan to bring or buy your own on the day (th
 Each session will have a combination of presentations and practical exercises. Please note that exact timings may vary on the day.
 
 * 9:00-9:30 - Room open for set-up and troubleshooting installations.
-  * Please ensure you have internet access through eduroam or the Cloud. 
+  * Please ensure you have internet access through [eduroam or the Cloud](https://github.com/CefasRepRes/Git_Training/wiki#internet-access). 
   
 * **9:30-12:00 – [Introduction to Git & GitHub](https://www.dropbox.com/s/cxj54ivuj665vwf/Introduction_GitHub_1%20-%202022.pdf?dl=0)**
   * Why use version control, what is Git/GitHub? 
