@@ -21,7 +21,7 @@ We have written some instructions for installing the latest version of git on [M
 
 If you decide to install git using a different method, or you already have an older version of git installed on your Windows, Linux or OS X device, you may have to manually create a token, which is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
 
-#### Windows Installations 
+#### Installing on Windows devices 
 In the Windows installation wizard accept all the default settings **except for the default text editor**. 
 
 If you are not familiar with any of the editors, **choose notepad**. 
