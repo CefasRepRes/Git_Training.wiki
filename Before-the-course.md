@@ -104,8 +104,8 @@ This course will focus on using git from the command line.
 
 After the course, if you'd prefer to use a graphical interface, there are a number of options you could consider. More information is available in the links provided [here](https://github.com/CefasRepRes/Git_Training/wiki/Help#git-clients-with-graphical-user-interface-gui).
 
-[GitHub Desktop](https://desktop.github.com/) provides a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only). 
-
 If you are an RStudio user it is possible to use many basic git operations from the IDE. See these instructions on [how to integrate git with RStudio](https://support.rstudio.com/hc/en-us/articles/200532077-Version-Control-with-Git-and-SVN).
 
-If you are a python user, it is possible to use many basic git operations from the [pycharm IDE](https://www.jetbrains.com/help/pycharm/version-control-integration.html). 
+If you are a python user, it is possible to use many basic git operations from the [pycharm IDE](https://www.jetbrains.com/help/pycharm/version-control-integration.html).
+
+[GitHub Desktop](https://desktop.github.com/) also provides a graphical user interface specifically designed to interface with repositories hosted on GitHub.com (macOS and Windows versions only).  
