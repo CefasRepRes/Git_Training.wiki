@@ -63,7 +63,7 @@ If you plan to use git on Ada, you should access their most recent installation 
 
 1. Start the command line. In Windows this is done by starting "git Bash" from the start menu. In macOS or linux, just start your terminal.
 
-2. Issue the command 
+2. Issue the commands below (copy+paste) 
 ```
 git --version
 ``` 
