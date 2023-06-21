@@ -41,8 +41,13 @@ In the Windows installation wizard accept all the default settings, except for:
 
 * **Choosing the default text editor** 
   * If you are not familiar with any of the editors, _*choose notepad*_. 
+
+<img src="https://github.com/CefasRepRes/Git_Training/blob/main/images/git_install_editor.png" height="400" />
+
 * Override the default branch name for new repositories
   * We recommend you set your default branch name to: **main** 
+
+<img src="https://github.com/CefasRepRes/Git_Training/blob/main/images/git_install_initial_branch.png" height="400" />
 
 
 ### Installing on Linux or Mac devices
