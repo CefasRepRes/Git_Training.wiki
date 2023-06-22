@@ -26,7 +26,7 @@ The course will be hosted as an in-person event, held in: **Julian Study Centre 
 
 Directions to the building can be found here: [///stop.homes.lobby](http://what3words.com/stop.homes.lobby)
 
-Advice on travel to UEA can be found [here](). 
+Advice on travel to UEA can be found below. 
 
 
 ## Before the Course
@@ -58,5 +58,5 @@ https://www.uea.ac.uk/web/about/information-for-visitors/travel-and-transport
 
 It would be really useful for you to provide feedback on the course. Did you find it useful? What could be improved next time?  
 
-Please provide your anonymous feedback [here]().
+Please provide your anonymous feedback [here](https://forms.gle/ff5mi5bk53cCQ2zN8).
 
