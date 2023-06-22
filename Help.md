@@ -1,8 +1,8 @@
 If you get stuck using git either during or after the course, there are lots of useful references out there. 
 
 Here are a couple of "cheat sheets" you might find useful to refer to: 
-* For [git commands](https://www.dropbox.com/s/w3v90w514z0c6gu/git-cheat-sheet-education.pdf?dl=0) 
-* For [unix commands](https://www.dropbox.com/s/vwskd5u6bxlvo7y/Command%20Line%20Cheat%20Sheet.pdf?dl=0)
+* For [git commands](https://education.github.com/git-cheat-sheet-education.pdf) 
+* For [unix commands](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Command%20Line%20Cheat%20Sheet.pdf)
 
 To open documentation on any git command, from the command line use: 
 ```
