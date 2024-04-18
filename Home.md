@@ -12,21 +12,19 @@ Instructors:
 
 * _David Ryder, Cefas_
 
-Additional support: 
-
-* _Robert Blackwell, Cefas_
+* _Stephen Gregory, Cefas_
 
 ## When
 
-* Friday 23rd June, 9:30-16:00
+* Thursday 6th June, 9:15-16:45
 
 ## Where
 
-The course will be hosted as an in-person event, held in: **Julian Study Centre - JSC 1.02, University of East Anglia (UEA), Norwich, NR47TJ**
+The course will be hosted as an in-person event, held in: **ZICER 0.01, University of East Anglia (UEA), Norwich, NR47TJ**
 
-Directions to the building can be found here: [///stop.homes.lobby](http://what3words.com/stop.homes.lobby)
+Directions to the building can be found here: [///slang.clocks.dash](https://w3w.co/slang.clocks.dash)
 
-Advice on travel to UEA can be found [here](). 
+Advice on travel to UEA can be found [here](https://www.uea.ac.uk/about/information-for-visitors/travel-and-transport). 
 
 
 ## Before the Course
