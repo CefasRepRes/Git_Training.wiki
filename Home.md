@@ -24,7 +24,7 @@ The course will be hosted as an in-person event, held in: **ZICER 0.01, Universi
 
 Directions to the building can be found here: [///slang.clocks.dash](https://w3w.co/slang.clocks.dash)
 
-Advice on travel to UEA can be found [here](https://www.uea.ac.uk/about/information-for-visitors/travel-and-transport). 
+Advice on travel to UEA can be found below. 
 
 
 ## Before the Course
@@ -56,5 +56,5 @@ https://www.uea.ac.uk/web/about/information-for-visitors/travel-and-transport
 
 It would be really useful for you to provide feedback on the course. Did you find it useful? What could be improved next time?  
 
-Please provide your anonymous feedback [here]().
+Please provide your anonymous feedback [here](https://forms.gle/ff5mi5bk53cCQ2zN8).
 
