@@ -18,7 +18,7 @@ This should work on any 64-bit Intel or AMD computer running any Linux distribut
 
 6. Create an environment with git and gh installed:
 
-`mamba create --name=git git gh=2.24.1`
+`mamba create --name=git git gh`
 
 7. Activate the environment.
 
