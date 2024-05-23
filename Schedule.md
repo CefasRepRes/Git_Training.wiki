@@ -31,8 +31,9 @@ Each session will have a combination of presentations and practical exercises. P
   * Sharing in practice.
 
 * 16:00-16:45 - Going forward with Git
+  * Use with RStudio (or other GUI's)
   * Personal practice/ Q&A
-  * Instructors will be available after the course to answer any questions.
+  * Instructors will be available after the course to answer any questions. 
 
 ## Feedback
 
