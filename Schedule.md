@@ -6,10 +6,10 @@ _Lunch will not be provided. Please plan to bring or buy your own on the day (th
 
 Each session will have a combination of presentations and practical exercises. Please note that exact timings may vary on the day.
 
-* 9:00-9:30 - Room open for set-up and troubleshooting installations.
+* 9:00-9:15 - Room open for set-up and troubleshooting installations.
   * Please ensure you have internet access through [eduroam or the Cloud](https://github.com/CefasRepRes/Git_Training/wiki#internet-access). 
   
-* **9:30-12:00 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2023.pdf)**
+* **9:15-12:00 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2023.pdf)**
   * Why use version control, what is Git/GitHub? 
   * Introduction to [command line basics](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Command%20Line%20Cheat%20Sheet.pdf) 
 * **10:45-11:00 - Break**
@@ -30,7 +30,8 @@ Each session will have a combination of presentations and practical exercises. P
   * How to clone or fork repositories?
   * Sharing in practice.
 
-* 16:00-16:30 - Personal practice/ Q&A
+* 16:00-16:45 - Going forward with Git
+  * Personal practice/ Q&A
   * Instructors will be available after the course to answer any questions.
 
 ## Feedback
