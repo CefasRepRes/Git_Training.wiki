@@ -1,4 +1,4 @@
-The course will run from 9:30-16:00, however the room will be available from 9:00-16:30 on the day, in case any further assistance is needed before or after the event.
+The course will run from 9:15-16:45, however the room will be available from 9:00-17:00 on the day, in case any further assistance is needed before or after the event.
 
 _Lunch will not be provided. Please plan to bring or buy your own on the day (there is a cafe available on site)._ 
 
