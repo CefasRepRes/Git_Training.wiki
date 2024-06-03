@@ -6,10 +6,9 @@ To ensure that all runs smoothly on the day, please read and follow this advice 
 If you don't yet have one, create a free personal account on [GitHub](https://github.com/). This will allow you to create private or public repositories of your own code.
 
 ### Account settings
-For Cefas users, please choose two-factor authentication (2FA) for your GitHub account. For UEA attendees, we *strongly* recommend choosing this option as well, to improve security on your account. 
+GitHub now requires all users who contribute code to use two-factor authentication (2FA), to improve security on your account. New users are likely to be prompted to set this up when creating your account. However, if you created an account prior to 2023, you may need to activate this option within your account settings.  
 
 The easiest way to configure 2FA with GitHub is to use an authenticator app, as described [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication#configuring-two-factor-authentication-using-a-totp-mobile-app). 
-
 
 ## II - Install git software
 
