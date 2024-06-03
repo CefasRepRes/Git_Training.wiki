@@ -9,7 +9,7 @@ Each session will have a combination of presentations and practical exercises. P
 * 9:00-9:15 - Room open for set-up and troubleshooting installations.
   * Please ensure you have internet access through [eduroam or the Cloud](https://github.com/CefasRepRes/Git_Training/wiki#internet-access). 
   
-* **9:15-12:00 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2023.pdf)**
+* **9:15-12:00 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2024.pdf)**
   * Why use version control, what is Git/GitHub? 
   * Introduction to [command line basics](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Command%20Line%20Cheat%20Sheet.pdf) 
 * **10:45-11:00 - Break**
@@ -18,13 +18,13 @@ Each session will have a combination of presentations and practical exercises. P
   
 * **12:00-13:00 - Lunch**  
   
-* **13:00-14:45 - [Further ways to manage your own projects](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_2-2023.pdf)**  
+* **13:00-14:45 - [Further ways to manage your own projects](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_2-2024.pdf)**  
   * When mistakes happen. 
   * Creating branches 
 
 * **14:45-15:00 - Break**
   
-* **15:00-16:00 - [How to collaborate?](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_3-2023.pdf)** 
+* **15:00-16:00 - [How to collaborate?](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_3-2024.pdf)** 
   * Access permissions  
   * Benefits of Organisations
   * How to clone or fork repositories?
@@ -37,6 +37,6 @@ Each session will have a combination of presentations and practical exercises. P
 
 ## Feedback
 
-At the end of the course, we would really appreciate your feedback [here](https://forms.gle/ff5mi5bk53cCQ2zN8).
+At the end of the course, we would really appreciate your feedback [here](https://forms.gle/uaCPkrVZHngmHXQp9).
 
 All responses will be anonymous. 
