@@ -34,7 +34,7 @@ Please see instructions [here](https://github.com/CefasRepRes/Git_Training/wiki/
 
 ## On the Day
 
-The course will include three sessions. A rough schedule can be found [here](https://github.com/CefasRepRes/Git_Training/wiki/Schedule).
+The course will include three sessions, outlined in our [rough schedule here](https://github.com/CefasRepRes/Git_Training/wiki/Schedule).
 
 As the course will involve both practical exercises as well as taught content, **please bring your laptop** to work with on the day. 
 
