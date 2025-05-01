@@ -16,7 +16,7 @@ Instructors:
 
 ## When
 
-* Thursday 6th June, 9:15-16:45
+* Friday 16th May, 9:15-16:45
 
 ## Where
 
@@ -56,5 +56,5 @@ https://www.uea.ac.uk/web/about/information-for-visitors/travel-and-transport
 
 It would be really useful for you to provide feedback on the course. Did you find it useful? What could be improved next time?  
 
-Please provide your anonymous feedback [here](https://forms.gle/ff5mi5bk53cCQ2zN8).
+Please provide your anonymous feedback [here]().
 
