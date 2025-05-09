@@ -12,7 +12,7 @@ The easiest way to configure 2FA with GitHub is to use an authenticator app, as 
 
 ## II - Install git software
 
-**Please make sure you install [git software](https://git-scm.com/download/) before the course.** 
+**Please make sure you install [git software](https://git-scm.com/) before the course.** 
 
 *Before downloading through the link above, please read through the relevant advice below.* 
 
