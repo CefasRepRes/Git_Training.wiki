@@ -37,6 +37,6 @@ Each session will have a combination of presentations and practical exercises. P
 
 ## Feedback
 
-At the end of the course, we would really appreciate your feedback [here]().
+At the end of the course, we would really appreciate your feedback [here](https://forms.gle/RZnDNVUEm3qT4DZ48).
 
 All responses will be anonymous. 
