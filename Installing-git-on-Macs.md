@@ -6,11 +6,11 @@ This should work on any Mac running OS 10.9 or later, with an intel or silicon p
 
 2. Download mambaforge:
 
-`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-MacOSX-x86_64.sh`
+`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-MacOSX-x86_64.sh`
 
 3. Install mambaforge:
 
-`sh Mambaforge-MacOSX-x86_64.sh`
+`sh Miniforge3-MacOSX-x86_64.sh`
 
 4. Agree to continue with the installation, if you are warned about the computer not being 64-bit, agree to the license, and when the installer offers to intialize Mambaforge type 'yes'.
 
