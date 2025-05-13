@@ -18,13 +18,13 @@ Each session will have a combination of presentations and practical exercises. P
   
 * **12:00-13:00 - Lunch**  
   
-* **13:00-14:45 - [Further ways to manage your own projects]()**  
+* **13:00-14:45 - [Further ways to manage your own projects](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_2-2025.pdf)**  
   * When mistakes happen. 
   * Creating branches 
 
 * **14:45-15:00 - Break**
   
-* **15:00-16:00 - [How to collaborate?]()** 
+* **15:00-16:00 - [How to collaborate?](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_3-2025.pdf)** 
   * Access permissions  
   * Benefits of Organisations
   * How to clone or fork repositories?
