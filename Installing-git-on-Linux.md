@@ -6,11 +6,11 @@ This should work on any 64-bit Intel or AMD computer running any Linux distribut
 
 2. Download mambaforge:
 
-`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Linux-x86_64.sh`
+`curl -L -O https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh`
 
 3. Install mambaforge:
 
-`sh Mambaforge-Linux-x86_64.sh`
+`sh Miniforge3-Linux-x86_64.sh`
 
 4. Agree to the license, agree to the default location for installing mamba, and when the installer offers to intialize Mambaforge type 'yes'.
 
