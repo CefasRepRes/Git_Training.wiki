@@ -9,7 +9,7 @@ Each session will have a combination of presentations and practical exercises. P
 * 9:00-9:15 - Room open for set-up and troubleshooting installations.
   * Please ensure you have internet access through [eduroam or the Cloud](https://github.com/CefasRepRes/Git_Training/wiki#internet-access). 
   
-* **9:15-12:00 – [Introduction to Git & GitHub]()**
+* **9:15-12:00 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2025.pdf)**
   * Why use version control, what is Git/GitHub? 
   * Introduction to [command line basics](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Command%20Line%20Cheat%20Sheet.pdf) 
 * **10:45-11:00 - Break**
