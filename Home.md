@@ -14,7 +14,7 @@ Instructors:
 
 ## When
 
-* Friday 16th May, 9:15-16:45
+* Wednesday 3rd of June, 9:15-16:45
 
 ## Where
 
