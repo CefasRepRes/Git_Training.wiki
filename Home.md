@@ -6,8 +6,6 @@ Training course between Cefas and the [Centre for Environment Fisheries and Aqua
 
 Instructors:
 
-* _Jennifer Graham, Cefas_
-
 * _Tiago Silva, Cefas_
 
 * _David Ryder, Cefas_
@@ -20,7 +18,7 @@ Instructors:
 
 ## Where
 
-The course will be hosted as an in-person event, held in: **ZICER 0.01, University of East Anglia (UEA), Norwich, NR47TJ**
+The course will be hosted as an in-person event, held in: **MED 0.30, University of East Anglia (UEA), Norwich, NR47TJ**
 
 Directions to the building can be found here: [///slang.clocks.dash](https://w3w.co/slang.clocks.dash)
 
