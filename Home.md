@@ -20,7 +20,7 @@ Instructors:
 
 The course will be hosted as an in-person event, held in: **MED 0.30, University of East Anglia (UEA), Norwich, NR47TJ**
 
-Directions to the building can be found here: [///slang.clocks.dash](https://w3w.co/slang.clocks.dash)
+Directions to the building can be found here: [///hidden.quite.refuse](https://w3w.co/hidden.quite.refuse)
 
 Advice on travel to UEA can be found below. 
 
