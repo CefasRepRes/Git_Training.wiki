@@ -22,7 +22,7 @@ To manage your GitHub repositories from the command line, you will need to use t
 
 If you install [git for windows](https://git-scm.com/download/win), you should be automatically prompted to create a token when you access a private repository for the first time, as long as git was installed after January 2023. 
 
-If you are using Linux or a Mac, git may already be preinstalled. If not, open a terminal and install it using an appropriate package manager (e.g. see[here](https://git-scm.com/install/mac)). For Mac users the simplest approach is probably `xcode-select --install`, although other options are available for more advanced users, and may allow installation of slightly more recent versions of git. 
+If you are using Linux or a Mac, git may already be preinstalled. If not, open a terminal and install it using an appropriate package manager (e.g. see [here](https://git-scm.com/install/mac)). For Mac users the simplest approach is probably `xcode-select --install`, although other options are available for more advanced users, and may allow installation of slightly more recent versions of git. 
 
 Once you have installed git on Linux or Mac computers, you need to manually create a token. This process is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
 
