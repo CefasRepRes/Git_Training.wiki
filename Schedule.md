@@ -9,16 +9,18 @@ Each session will have a combination of presentations and practical exercises. P
 * 9:00-9:15 – Room open for set-up and troubleshooting installations.
   * Please ensure you have internet access through [eduroam or the Cloud](https://github.com/CefasRepRes/Git_Training/wiki#internet-access). 
   
-<!-- David -->
+<!-- Stephen -->
 * **9:15-10:45 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2025.pdf)**
   * Why use version control, what is Git/GitHub? 
+
+<!-- David -->
   * Introduction to [command line basics](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Command%20Line%20Cheat%20Sheet.pdf) 
 
 * **10:45-11:00 – Break**
 
-<!-- Stephen -->
 * **11:00-12:00 – [Introduction to Git & GitHub (continued)](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2025.pdf)**
   * Basic Git workflow
+<!-- Stephen -->
   * Use of GitHub
   * Use with RStudio (or other GUI's)
   
@@ -31,11 +33,13 @@ Each session will have a combination of presentations and practical exercises. P
 
 * **15:00-15:15 – Break**
   
-<!-- Tiago -->
+<!-- Stephen -->
 * **15:15-16:15 – [How to collaborate?](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_3-2025.pdf)** 
   * Access permissions  
   * Benefits of Organisations
   * How to clone or fork repositories?
+
+<!-- Tiago -->
   * Sharing in practice.
 
 <!-- all -->
