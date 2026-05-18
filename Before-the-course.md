@@ -10,11 +10,13 @@ GitHub now requires all users who contribute code to use two-factor authenticati
 
 The easiest way to configure 2FA with GitHub is to use an authenticator app, as described [here](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication#configuring-two-factor-authentication-using-a-totp-mobile-app). 
 
-## II - Install git software
+## II - Installing git
 
-**Please make sure you install [git software](https://git-scm.com/) before the course.** 
+Please make sure you install [git](https://git-scm.com/) **_before_** the course.
 
-*Before downloading through the link above, please read through the relevant advice below.* 
+If you are using Linux or a Mac, git may already be preinstalled. If not, open a terminal and install it using an appropriate package manager (e.g. see [here](https://git-scm.com/install/mac)). For Mac users the simplest approach is probably to run `xcode-select --install`, although other options are available for more advanced users, and may allow installation of slightly more recent versions of git. 
+
+If you are using Windows please read our advice [here](https://github.com/CefasRepRes/Git_Training/wiki/Before-the-course/#installing-on-windows-devices) before you install git. 
 
 ### Token Authentication
 
@@ -22,9 +24,30 @@ To manage your GitHub repositories from the command line, you will need to use t
 
 If you install [git for windows](https://git-scm.com/download/win), you should be automatically prompted to create a token when you access a private repository for the first time, as long as git was installed after January 2023. 
 
-If you are using Linux or a Mac, git may already be preinstalled. If not, open a terminal and install it using an appropriate package manager (e.g. see [here](https://git-scm.com/install/mac)). For Mac users the simplest approach is probably `xcode-select --install`, although other options are available for more advanced users, and may allow installation of slightly more recent versions of git. 
+Linux or Mac computers will need to manually create a token:
 
-Once you have installed git on Linux or Mac computers, you need to manually create a token. This process is described [here](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token). 
+* Log into GitHub
+
+* Click on the icon in the top right hand corner of the website to open the drop down menu.
+
+* Click on Settings
+
+* On the left hand side of the website click on 
+  * Developer Settings > Personal Access Tokens > Tokens (classic)
+
+* Select 'Generate new token (classic)' from the drop down menu.
+
+* Add a note to say what computer will be using the access token (e.g. HPC, Workstation or Laptop)
+
+* Set expiration to 'Never' (or a date)
+
+* Tick the box which says 'repo' (and nothing else)
+
+* Click on 'Generate Token'
+
+* Copy the token which is displayed on the webpage.
+
+* You will need the token at some point during the workshop, so please save it somewhere safe.
 
 ### Installing on Windows devices 
 You shouldn't need administrator rights for installing on Windows.
@@ -43,7 +66,7 @@ In the Windows installation wizard accept all the default settings, except for:
 
 ### Using git on UEA HPC
 
-If you plan to use git on Ada, you should access their most recent installation using: 
+If you plan to use git on HALI, you should access their most recent installation using: 
 ```module add git```
 
 
