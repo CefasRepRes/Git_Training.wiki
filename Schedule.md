@@ -18,9 +18,9 @@ Each session will have a combination of presentations and practical exercises. P
 
 * **10:45-11:00 – Break**
 
+<!-- David (1st) & Stephen (2nd + 3rd) -->
 * **11:00-12:00 – [Introduction to Git & GitHub (continued)](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2025.pdf)**
   * Basic Git workflow
-<!-- Stephen -->
   * Use of GitHub
   * Use with RStudio (or other GUI's)
   
