@@ -47,8 +47,12 @@ Each session will have a combination of presentations and practical exercises. P
   * Personal practice / Q&A
   * Instructors will be available after the course to answer any questions. 
 
+## Cheat sheet
+
+GitHub's [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+
 ## Feedback
 
-At the end of the course, we would really appreciate your feedback [here](https://forms.gle/RZnDNVUEm3qT4DZ48).
+At the end of the course, we would really appreciate your feedback [here](https://forms.gle/ca7rSUukovKb3DMN7).
 
 All responses will be anonymous. 
