@@ -10,7 +10,7 @@ Each session will have a combination of presentations and practical exercises. P
   * Please ensure you have internet access through [eduroam or the Cloud](https://github.com/CefasRepRes/Git_Training/wiki#internet-access). 
   
 <!-- Stephen -->
-* **9:15-10:45 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2025.pdf)**
+* **9:15-10:45 – [Introduction to Git & GitHub](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2026.pdf)**
   * Why use version control, what is Git/GitHub? 
 
 <!-- David -->
@@ -19,7 +19,7 @@ Each session will have a combination of presentations and practical exercises. P
 * **10:45-11:00 – Break**
 
 <!-- David (1st) & Stephen (2nd + 3rd) -->
-* **11:00-12:00 – [Introduction to Git & GitHub (continued)](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2025.pdf)**
+* **11:00-12:00 – [Introduction to Git & GitHub (continued)](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_1-2026.pdf)**
   * Basic Git workflow
   * Use of GitHub
   * Use with RStudio (or other GUI's)
@@ -27,14 +27,14 @@ Each session will have a combination of presentations and practical exercises. P
 * **12:15-13:15 – Lunch**  
   
 <!-- Tiago -->
-* **13:15-15:00 – [Further ways to manage your own projects](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_2-2025.pdf)**  
+* **13:15-15:00 – [Further ways to manage your own projects](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_2-2026.pdf)**  
   * When mistakes happen. 
   * Creating branches 
 
 * **15:00-15:15 – Break**
   
 <!-- Stephen -->
-* **15:15-16:15 – [How to collaborate?](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_3-2025.pdf)** 
+* **15:15-16:15 – [How to collaborate?](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Introduction_GitHub_3-2026.pdf)** 
   * Access permissions  
   * Benefits of Organisations
   * How to clone or fork repositories?
