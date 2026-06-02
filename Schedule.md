@@ -48,7 +48,9 @@ Each session will have a combination of presentations and practical exercises. P
   * Instructors will be available after the course to answer any questions. 
 
 ## Cheat sheet
+
 [Cheat sheet](https://github.com/CefasRepRes/Git_Training/blob/main/course-materials/Git_Cheat_Sheet.pdf)
+
 GitHub's [cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
 ## Feedback
